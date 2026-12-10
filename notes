@@ -1,0 +1,4 @@
+The input must be moved into r13. (there is a comment in front of the line)
+any negative number will annihilate the program.
+
+I only made this program for the sake of learning basic assembly
